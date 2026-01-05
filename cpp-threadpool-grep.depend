@@ -1,0 +1,30 @@
+# depslib dependency file v1.0
+1767428999 source:c:\users\user\desktop\project\cpp-threadpool-grep\thread_pool.cpp
+	"thread_pool.h"
+
+1767428992 c:\users\user\desktop\project\cpp-threadpool-grep\thread_pool.h
+	"blocking_queue.h"
+	<vector>
+	<thread>
+	<functional>
+	<future>
+
+1767428980 c:\users\user\desktop\project\cpp-threadpool-grep\blocking_queue.h
+	<queue>
+	<mutex>
+	<condition_variable>
+
+1767445534 source:c:\users\user\desktop\project\cpp-threadpool-grep\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+	<unordered_set>
+	<optional>
+	<filesystem>
+	<algorithm>
+	<cctype>
+	<future>
+	<chrono>
+	"thread_pool.h"
+

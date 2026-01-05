@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="cpp-threadpool-grep" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc-mingw64" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/cpp-threadpool-grep" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc-mingw64" />
+				<Option parameters="--root . --pattern ThreadPool --ext .cpp,.h --threads 8 --exclude-dir .git,bin,obj,build --exclude-ext .cbp,.layout,.depend --count-only" />
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/cpp-threadpool-grep" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc-mingw64" />
+			</Target>
+		</Build>
+		<Unit filename="blocking_queue.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="thread_pool.cpp" />
+		<Unit filename="thread_pool.h" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

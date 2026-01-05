@@ -1,0 +1,20 @@
+# Build folders
+bin/
+obj/
+build/
+out/
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.dll
+
+# IDE
+.vs/
+.vscode/
+*.cbp.user
+
+# OS
+.DS_Store
+Thumbs.db
